@@ -129,5 +129,5 @@ dirty.c | ./dirty | /etc/passwd based root | PTRACE_POKEDATA
 <li>Generates a new password hash on the fly and modifies /etc/passwd automatically. Just run and pwn.</li>
 </ul>
 </li>
-</ul>Table of PoCs
+
 
